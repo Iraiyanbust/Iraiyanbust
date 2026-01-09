@@ -1,4 +1,4 @@
-## Hi 👋 I'm Master  
+## Hi 👋 I'm Iraiyanbu S T
 
 🎓 College Student | 📊 Data Science & Analytics Enthusiast | 💻 Developer  
 
